@@ -1,0 +1,8 @@
+# Verified with Python 3.9 and TensorFlow 2.10 on Windows CPU.
+tensorflow==2.10.0
+keras==2.10.0
+tensorflow-estimator==2.10.0
+h5py==3.14.0
+numpy==1.26.4
+scipy==1.13.1
+protobuf==3.19.6

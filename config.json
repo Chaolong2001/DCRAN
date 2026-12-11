@@ -1,0 +1,90 @@
+{
+  "source": [
+    [
+      "Bearing1_1.mat",
+      "sample",
+      500
+    ],
+    [
+      "Bearing1_2.mat",
+      "sample",
+      500
+    ],
+    [
+      "Bearing1_3.mat",
+      "sample",
+      500
+    ],
+    [
+      "Bearing1_4.mat",
+      "sample",
+      500
+    ],
+    [
+      "Bearing1_5.mat",
+      "sample",
+      500
+    ]
+  ],
+  "target": [
+    [
+      "B1_1.mat",
+      "H_data",
+      100
+    ]
+  ],
+  "tasks": {
+    "task1": {
+      "file": [
+        "B2_1.mat",
+        "H_data"
+      ],
+      "fpf_1based": 161,
+      "sample_interval_seconds": 10
+    },
+    "task2": {
+      "file": [
+        "haust_bearing1.mat",
+        "H_data"
+      ],
+      "fpf_1based": 10967,
+      "sample_interval_seconds": 1
+    },
+    "task3": {
+      "file": [
+        "haust_bearing2.mat",
+        "H_data"
+      ],
+      "fpf_1based": 9486,
+      "sample_interval_seconds": 1
+    }
+  },
+  "length": 2048,
+  "model": {
+    "gamma": 2
+  },
+  "training": {
+    "epochs": 100,
+    "batch_size": 50,
+    "initial_lr": 0.01,
+    "final_lr": 0.0005,
+    "ema": 0.99,
+    "nu": 0.01,
+    "byol_weight": 1,
+    "ha_weight": 1,
+    "mmd_weight": 0.8
+  },
+  "online": {
+    "calibration_size": 100,
+    "epochs": 100,
+    "batch_size": 50,
+    "lr": 0.001,
+    "kl_weight": 0.1,
+    "q_in": 0.95,
+    "q_out": 0.99
+  },
+  "alarm": {
+    "threshold": 0.5,
+    "consecutive": 5
+  }
+}
